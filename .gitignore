@@ -1,0 +1,27 @@
+# Dependencies (huge folders that npm recreates)
+node_modules/
+
+# Secrets and environment files (NEVER commit these)
+.env
+.env.*
+!.env.example
+
+# Build output
+client/build/
+client/dist/
+build/
+dist/
+
+# Private uploads and logs
+server/uploads/
+*.log
+logs/
+coverage/
+
+# Research results generated from real experiment runs
+research/results/*
+!research/results/.gitkeep
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
