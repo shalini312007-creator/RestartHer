@@ -1,15 +1,31 @@
-// Temporary test server. We will replace this with the full, modular
-// ReStartHer server in the next phase.
+// server/server.js
+// Temporary entry point. In a later step we will split this into app.js and server.js.
+
+require('dotenv').config();
+
 const express = require('express');
+const mongoose = require('mongoose');
+const connectDB = require('./config/db');
 
 const app = express();
-const PORT = 5000;
+const PORT = process.env.PORT || 5000;
 
-// A simple health-check route
+// Health-check route: also reports the database connection state
 app.get('/api/health', (req, res) => {
-  res.json({ status: 'ok', message: 'ReStartHer server is running' });
+  const dbState = mongoose.connection.readyState === 1 ? 'connected' : 'not connected';
+  res.json({
+    status: 'ok',
+    message: 'ReStartHer server is running',
+    database: dbState,
+  });
 });
 
-app.listen(PORT, () => {
-  console.log('Server running on http://localhost:' + PORT);
-});
+// Connect to the database first, then start the server
+const start = async () => {
+  await connectDB();
+  app.listen(PORT, () => {
+    console.log('Server running on http://localhost:' + PORT);
+  });
+};
+
+start();
