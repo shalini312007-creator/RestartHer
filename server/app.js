@@ -10,6 +10,8 @@ const mongoSanitize = require('express-mongo-sanitize');
 
 const authRoutes = require('./routes/authRoutes');
 const jobRoutes = require('./routes/jobRoutes');
+const profileRoutes = require('./routes/profileRoutes');
+const recommendationRoutes = require('./routes/recommendationRoutes');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 
 const app = express();
@@ -41,6 +43,8 @@ app.get('/api/health', (req, res) => {
 // Routes
 app.use('/api/auth', authRoutes);
 app.use('/api/jobs', jobRoutes);
+app.use('/api/profile', profileRoutes);
+app.use('/api/recommendations', recommendationRoutes);
 
 // Errors (must stay last)
 app.use(notFound);
