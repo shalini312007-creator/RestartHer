@@ -1,0 +1,92 @@
+/* client/src/styles/global.css
+   ReStartHer design system: colors, spacing, typography, base styles. */
+
+   :root {
+    /* Brand */
+    --color-primary: #4a1d5c;
+    --color-primary-dark: #35123f;
+    --color-primary-light: #f3e8f7;
+    --color-accent: #e8667a;
+    --color-accent-dark: #d04a5f;
+  
+    /* Neutrals */
+    --color-bg: #faf8fb;
+    --color-surface: #ffffff;
+    --color-text: #231a29;
+    --color-text-muted: #6b5f73;
+    --color-border: #e5dde9;
+  
+    /* Status */
+    --color-success: #1f7a4d;
+    --color-warning: #b26a00;
+    --color-danger: #b3261e;
+  
+    /* Spacing */
+    --space-1: 4px;
+    --space-2: 8px;
+    --space-3: 12px;
+    --space-4: 16px;
+    --space-5: 24px;
+    --space-6: 32px;
+    --space-7: 48px;
+    --space-8: 64px;
+  
+    /* Shape and shadow */
+    --radius: 10px;
+    --shadow: 0 2px 12px rgba(74, 29, 92, 0.08);
+  
+    /* Typography */
+    --font-body: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;
+  }
+  
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--color-text);
+    background: var(--color-bg);
+  }
+  
+  h1, h2, h3, h4 {
+    margin: 0 0 var(--space-3);
+    line-height: 1.25;
+    color: var(--color-primary);
+  }
+  
+  p {
+    margin: 0 0 var(--space-4);
+  }
+  
+  a {
+    color: var(--color-primary);
+  }
+  
+  img {
+    max-width: 100%;
+  }
+  
+  :focus-visible {
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+  
+  /* Only left and right padding, so sections can add their own top and bottom padding */
+  .container {
+    width: 100%;
+    max-width: 1120px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: var(--space-4);
+    padding-right: var(--space-4);
+  }

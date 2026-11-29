@@ -1,0 +1,113 @@
+/* client/src/pages/Dashboard.css */
+.dash {
+    padding: var(--space-7) 0;
+  }
+  
+  .dash__head {
+    margin-bottom: var(--space-6);
+  }
+  
+  .dash__head h1 {
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+  }
+  
+  .dash__head p {
+    color: var(--color-text-muted);
+    margin: 0;
+  }
+  
+  .dash__section-title {
+    margin: var(--space-6) 0 var(--space-4);
+    font-size: 1.2rem;
+  }
+  
+  .dash__list {
+    display: grid;
+    gap: var(--space-4);
+  }
+  
+  .dash__card {
+    padding: var(--space-5);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  
+  .dash__card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+  
+  .dash__card h3 {
+    margin: 0 0 var(--space-1);
+  }
+  
+  .dash__meta {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+  }
+  
+  .dash__score {
+    flex-shrink: 0;
+    padding: var(--space-1) var(--space-3);
+    border-radius: 999px;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+    font-weight: 700;
+  }
+  
+  .dash__chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-3);
+  }
+  
+  .chip {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+  }
+  
+  .chip--ok {
+    background: #e3f4ea;
+    color: var(--color-success);
+  }
+  
+  .chip--warn {
+    background: #fff1d9;
+    color: var(--color-warning);
+  }
+  
+  .chip--muted {
+    background: #eee9f1;
+    color: var(--color-text-muted);
+  }
+  
+  .dash__note {
+    margin: var(--space-3) 0 0;
+    font-size: 0.85rem;
+    color: var(--color-text-muted);
+  }
+  
+  .dash__empty {
+    padding: var(--space-6);
+    text-align: center;
+    background: var(--color-surface);
+    border: 1px dashed var(--color-border);
+    border-radius: var(--radius);
+    color: var(--color-text-muted);
+  }
+  
+  .dash__alert {
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius);
+    background: #fdecea;
+    color: var(--color-danger);
+    font-weight: 500;
+  }

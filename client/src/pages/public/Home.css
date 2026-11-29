@@ -1,0 +1,220 @@
+/* client/src/pages/public/Home.css */
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #4a1d5c 0%, #6b2c82 60%, #8d4aa6 100%);
+    color: #fff;
+    padding: var(--space-8) 0;
+    overflow: hidden;
+  }
+  
+  .hero__inner {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: var(--space-6);
+  }
+  
+  .hero__eyebrow {
+    display: inline-block;
+    margin-bottom: var(--space-4);
+    padding: var(--space-1) var(--space-3);
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.16);
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+  }
+  
+  .hero h1 {
+    color: #fff;
+    font-size: clamp(1.9rem, 4vw, 3rem);
+  }
+  
+  .hero__lead {
+    max-width: 560px;
+    font-size: 1.15rem;
+    color: #f0e4f6;
+  }
+  
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    margin-top: var(--space-5);
+  }
+  
+  .hero__visual {
+    display: flex;
+    justify-content: center;
+  }
+  
+  .hero-art {
+    width: 100%;
+    max-width: 460px;
+    height: auto;
+  }
+  
+  /* Buttons */
+  .btn {
+    display: inline-block;
+    padding: var(--space-3) var(--space-5);
+    border-radius: var(--radius);
+    font-weight: 600;
+    text-decoration: none;
+    border: 2px solid transparent;
+  }
+  
+  .btn--primary {
+    background: var(--color-accent);
+    color: #fff;
+  }
+  
+  .btn--primary:hover {
+    background: var(--color-accent-dark);
+  }
+  
+  .btn--outline {
+    border-color: #fff;
+    color: #fff;
+  }
+  
+  .btn--outline:hover {
+    background: rgba(255, 255, 255, 0.12);
+  }
+  
+  /* Sections */
+  .section {
+    padding-top: var(--space-8);
+    padding-bottom: var(--space-8);
+  }
+  
+  .section--tint {
+    background: var(--color-primary-light);
+  }
+  
+  .section__title {
+    text-align: center;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+  }
+  
+  .section__sub {
+    text-align: center;
+    color: var(--color-text-muted);
+    margin-bottom: var(--space-6);
+  }
+  
+  .grid {
+    display: grid;
+    gap: var(--space-5);
+  }
+  
+  .grid--3 {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+  
+  .grid--4 {
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  }
+  
+  /* Cards */
+  .card {
+    position: relative;
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: var(--space-5);
+    box-shadow: var(--shadow);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(74, 29, 92, 0.14);
+  }
+  
+  .card h3 {
+    margin-top: var(--space-3);
+  }
+  
+  .card p {
+    margin: 0;
+    color: var(--color-text-muted);
+  }
+  
+  .card__num {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-5);
+    font-size: 2.4rem;
+    font-weight: 700;
+    color: var(--color-primary-light);
+    line-height: 1;
+  }
+  
+  .icon-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+  }
+  
+  .icon-badge--accent {
+    background: #fde3e7;
+    color: var(--color-accent-dark);
+  }
+  
+  .icon-badge--light {
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+    flex-shrink: 0;
+  }
+  
+  /* Employer band */
+  .employer {
+    display: flex;
+    align-items: center;
+    gap: var(--space-5);
+    padding: var(--space-6);
+    border-radius: 20px;
+    background: linear-gradient(135deg, #35123f 0%, #4a1d5c 100%);
+    color: #fff;
+  }
+  
+  .employer__text {
+    flex: 1;
+  }
+  
+  .employer h2 {
+    color: #fff;
+    font-size: 1.5rem;
+  }
+  
+  .employer p {
+    margin: 0;
+    color: #e9dff0;
+  }
+  
+  /* Tablet and mobile */
+  @media (max-width: 860px) {
+    .hero__inner {
+      grid-template-columns: 1fr;
+    }
+  
+    .hero__visual {
+      order: -1;
+    }
+  
+    .hero-art {
+      max-width: 320px;
+    }
+  
+    .employer {
+      flex-direction: column;
+      align-items: flex-start;
+    }
+  }
