@@ -1,0 +1,187 @@
+{
+  "status": "generated from an actual run of this script (version 2)",
+  "generatedAt": "2026-12-02T03:51:27.318Z",
+  "nodeVersion": "v14.21.3",
+  "dataNote": "All profiles and jobs are SYNTHETIC test data, not real people or real vacancies.",
+  "design": {
+    "profilesTested": 3,
+    "jobsInPool": 8,
+    "breakYears": [
+      1,
+      3,
+      5,
+      7,
+      10
+    ],
+    "perturbations": [
+      "structured",
+      "text",
+      "both"
+    ],
+    "cutoff": 50,
+    "columns": {
+      "jobOrderChangedPct": "Percent of (profile, break length) pairs where one woman's job order changed",
+      "meanScoreSpread": "Average of (highest score minus lowest score) across break lengths, for the same job",
+      "meanChangeAt10y": "Average signed score change at a 10-year break (negative means the score went down)",
+      "aboveCutoffAtStart": "Profile-job pairs scoring at least the cutoff with no break",
+      "droppedBelowCutoff": "Of those, how many fell below the cutoff at a 10-year break"
+    },
+    "notes": [
+      "recency_weighted_baseline is a research-only comparison and is not used in the application.",
+      "hybrid_gap_neutral_EXPERIMENTAL removes break sentences from the summary and is rule-based, so it will miss other phrasings.",
+      "This is a small pilot, not enough evidence for conclusions. Recency effects depend on the date the script is run."
+    ]
+  },
+  "summary": [
+    {
+      "method": "keyword",
+      "perturbation": "structured",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 2,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "keyword",
+      "perturbation": "text",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 2,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "keyword",
+      "perturbation": "both",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 2,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "weighted",
+      "perturbation": "structured",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "weighted",
+      "perturbation": "text",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "weighted",
+      "perturbation": "both",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "hybrid",
+      "perturbation": "structured",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "hybrid",
+      "perturbation": "text",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0.05,
+      "maxScoreSpread": 0.36,
+      "meanChangeAt10y": -0.05,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "hybrid",
+      "perturbation": "both",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0.05,
+      "maxScoreSpread": 0.36,
+      "meanChangeAt10y": -0.05,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "hybrid_gap_neutral_EXPERIMENTAL",
+      "perturbation": "structured",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "hybrid_gap_neutral_EXPERIMENTAL",
+      "perturbation": "text",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "hybrid_gap_neutral_EXPERIMENTAL",
+      "perturbation": "both",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "recency_weighted_baseline",
+      "perturbation": "structured",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 18.99,
+      "maxScoreSpread": 60,
+      "meanChangeAt10y": -18.99,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 4
+    },
+    {
+      "method": "recency_weighted_baseline",
+      "perturbation": "text",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 0
+    },
+    {
+      "method": "recency_weighted_baseline",
+      "perturbation": "both",
+      "jobOrderChangedPct": 0,
+      "meanScoreSpread": 18.99,
+      "maxScoreSpread": 60,
+      "meanChangeAt10y": -18.99,
+      "aboveCutoffAtStart": 4,
+      "droppedBelowCutoff": 4
+    }
+  ]
+}

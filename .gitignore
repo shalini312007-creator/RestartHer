@@ -18,10 +18,6 @@ server/uploads/
 logs/
 coverage/
 
-# Research results generated from real experiment runs
-research/results/*
-!research/results/.gitkeep
-
 # Operating system and editor files
 .DS_Store
 Thumbs.db
