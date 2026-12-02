@@ -1,12 +1,14 @@
 // client/src/services/api.js
 // One place for all calls to the backend. Uses the browser's built-in fetch.
+// The login token lives in sessionStorage: each tab has its own login, and it is
+// forgotten when the tab is closed.
 
 const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
 const TOKEN_KEY = 'restarther_token';
 
 export const getToken = () => {
   try {
-    return localStorage.getItem(TOKEN_KEY);
+    return sessionStorage.getItem(TOKEN_KEY);
   } catch (e) {
     return null;
   }
@@ -14,8 +16,8 @@ export const getToken = () => {
 
 export const setToken = (token) => {
   try {
-    if (token) localStorage.setItem(TOKEN_KEY, token);
-    else localStorage.removeItem(TOKEN_KEY);
+    if (token) sessionStorage.setItem(TOKEN_KEY, token);
+    else sessionStorage.removeItem(TOKEN_KEY);
   } catch (e) {
     // storage unavailable: the user will simply need to log in again
   }

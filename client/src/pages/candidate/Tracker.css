@@ -1,0 +1,103 @@
+/* client/src/pages/candidate/Tracker.css */
+.status {
+    display: inline-block;
+    padding: 3px 12px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+  
+  .status--submitted,
+  .status--under_review {
+    background: var(--color-primary-light);
+    color: var(--color-primary);
+  }
+  
+  .status--shortlisted,
+  .status--interview {
+    background: #fff1d9;
+    color: var(--color-warning);
+  }
+  
+  .status--offered {
+    background: #e3f4ea;
+    color: var(--color-success);
+  }
+  
+  .status--rejected {
+    background: #fdecea;
+    color: var(--color-danger);
+  }
+  
+  .status--withdrawn {
+    background: #eee9f1;
+    color: var(--color-text-muted);
+  }
+  
+  .timeline {
+    margin: var(--space-4) 0 0;
+    padding: 0 0 0 var(--space-4);
+    list-style: none;
+    border-left: 2px solid var(--color-border);
+  }
+  
+  .timeline li {
+    position: relative;
+    margin-bottom: var(--space-3);
+    font-size: 0.9rem;
+  }
+  
+  .timeline li::before {
+    content: '';
+    position: absolute;
+    left: calc(-1 * var(--space-4) - 6px);
+    top: 6px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+  
+  .timeline small {
+    display: block;
+    color: var(--color-text-muted);
+  }
+  
+  .tracker__actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-top: var(--space-4);
+  }
+  
+  .tbtn {
+    padding: var(--space-2) var(--space-4);
+    font: inherit;
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: var(--color-primary);
+    background: transparent;
+    border: 1.5px solid var(--color-primary);
+    border-radius: 999px;
+    cursor: pointer;
+    text-decoration: none;
+  }
+  
+  .tbtn:hover:not(:disabled) {
+    background: var(--color-primary-light);
+  }
+  
+  .tbtn--danger {
+    color: var(--color-danger);
+    border-color: var(--color-danger);
+  }
+  
+  .tbtn--danger:hover:not(:disabled) {
+    background: #fdecea;
+  }
+  
+  .tbtn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
