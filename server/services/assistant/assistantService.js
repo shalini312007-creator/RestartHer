@@ -213,7 +213,7 @@ const HANDLERS = {
       '• Preferred skills: ' + pct(HYBRID_WEIGHTS.preferredSkillOverlap) + '\n' +
       '• Experience relevance: ' + pct(HYBRID_WEIGHTS.experienceRelevance) + '\n' +
       '• Your preferences (work mode, type, location): ' + pct(HYBRID_WEIGHTS.preferenceCompatibility) + '\n' +
-      '• Text similarity between your profile and the job: ' + pct(HYBRID_WEIGHTS.semanticSimilarity) + '\n\n' +
+      '• Text similarity between your skills, job titles and roles and the job: ' + pct(HYBRID_WEIGHTS.semanticSimilarity) + '\n\n' +
       'The length of a career break is not part of the score. The score is a match indicator, not a prediction of getting hired.';
 
     if (user && user.role === 'candidate') {

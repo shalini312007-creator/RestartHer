@@ -1,6 +1,6 @@
 {
   "status": "generated from an actual run of this script (version 2)",
-  "generatedAt": "2026-12-02T03:51:27.318Z",
+  "generatedAt": "2026-12-02T04:01:38.097Z",
   "nodeVersion": "v14.21.3",
   "dataNote": "All profiles and jobs are SYNTHETIC test data, not real people or real vacancies.",
   "design": {
@@ -107,9 +107,9 @@
       "method": "hybrid",
       "perturbation": "text",
       "jobOrderChangedPct": 0,
-      "meanScoreSpread": 0.05,
-      "maxScoreSpread": 0.36,
-      "meanChangeAt10y": -0.05,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
       "aboveCutoffAtStart": 4,
       "droppedBelowCutoff": 0
     },
@@ -117,9 +117,9 @@
       "method": "hybrid",
       "perturbation": "both",
       "jobOrderChangedPct": 0,
-      "meanScoreSpread": 0.05,
-      "maxScoreSpread": 0.36,
-      "meanChangeAt10y": -0.05,
+      "meanScoreSpread": 0,
+      "maxScoreSpread": 0,
+      "meanChangeAt10y": 0,
       "aboveCutoffAtStart": 4,
       "droppedBelowCutoff": 0
     },

@@ -1,0 +1,2257 @@
+{
+  "note": "ALL profiles and jobs are SYNTHETIC. They are not real people or real vacancies.",
+  "seed": 20261202,
+  "referenceDate": "2026-12-02T00:00:00.000Z",
+  "developmentWordings": [
+    "I took a {Y} year career break to care for my family.",
+    "I had a {Y} year gap in my employment because of caregiving duties.",
+    "I was on maternity leave and then took {Y} years off work.",
+    "I took a {Y} year sabbatical to look after my family."
+  ],
+  "heldOutWordings": [
+    "I stepped away from work for {Y} years to raise my children.",
+    "After {Y} years as a full-time parent, I am returning to work.",
+    "I spent {Y} years as a homemaker and carer for my parents before deciding to rejoin the workforce.",
+    "My professional life was on pause for {Y} years because of family responsibilities."
+  ],
+  "jobs": [
+    {
+      "id": "SYN-J01",
+      "occupation": "Web Developer",
+      "title": "Junior Web Developer",
+      "description": "We are hiring a Junior Web Developer. You will work with html, mongodb, css as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "html",
+        "mongodb",
+        "css",
+        "javascript"
+      ],
+      "preferredSkills": [
+        "node.js",
+        "react"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "onsite",
+      "employmentType": "full-time",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "SYN-J02",
+      "occupation": "Web Developer",
+      "title": "Front-end Developer",
+      "description": "We are hiring a Front-end Developer. You will work with javascript, rest apis, html as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "javascript",
+        "rest apis",
+        "html",
+        "css"
+      ],
+      "preferredSkills": [
+        "node.js",
+        "git"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "hybrid",
+      "employmentType": "full-time",
+      "location": "Chennai"
+    },
+    {
+      "id": "SYN-J03",
+      "occupation": "Web Developer",
+      "title": "Full-stack Developer",
+      "description": "We are hiring a Full-stack Developer. You will work with mongodb, react, javascript as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "mongodb",
+        "react",
+        "javascript",
+        "css"
+      ],
+      "preferredSkills": [
+        "html"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "remote",
+      "employmentType": "contract",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J04",
+      "occupation": "Web Developer",
+      "title": "Web Application Developer",
+      "description": "We are hiring a Web Application Developer. You will work with react, javascript, css as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "react",
+        "javascript",
+        "css",
+        "mongodb"
+      ],
+      "preferredSkills": [
+        "html",
+        "node.js"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "SYN-J05",
+      "occupation": "Web Developer",
+      "title": "React Developer",
+      "description": "We are hiring a React Developer. You will work with node.js, html, git as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "node.js",
+        "html",
+        "git",
+        "react"
+      ],
+      "preferredSkills": [
+        "rest apis",
+        "javascript"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J06",
+      "occupation": "Data Analyst",
+      "title": "Data Analyst",
+      "description": "We are hiring a Data Analyst. You will work with excel, data cleaning, dashboards as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "excel",
+        "data cleaning",
+        "dashboards",
+        "tableau"
+      ],
+      "preferredSkills": [
+        "sql",
+        "statistics"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J07",
+      "occupation": "Data Analyst",
+      "title": "Business Analyst",
+      "description": "We are hiring a Business Analyst. You will work with data cleaning, python, statistics as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "data cleaning",
+        "python",
+        "statistics"
+      ],
+      "preferredSkills": [
+        "sql"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J08",
+      "occupation": "Data Analyst",
+      "title": "Reporting Analyst",
+      "description": "We are hiring a Reporting Analyst. You will work with data cleaning, excel, tableau as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "data cleaning",
+        "excel",
+        "tableau"
+      ],
+      "preferredSkills": [
+        "statistics"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "remote",
+      "employmentType": "contract",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J09",
+      "occupation": "Data Analyst",
+      "title": "MIS Executive",
+      "description": "We are hiring a MIS Executive. You will work with excel, statistics, dashboards as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "excel",
+        "statistics",
+        "dashboards",
+        "reporting"
+      ],
+      "preferredSkills": [
+        "tableau"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "onsite",
+      "employmentType": "contract",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "SYN-J10",
+      "occupation": "Data Analyst",
+      "title": "Junior Data Analyst",
+      "description": "We are hiring a Junior Data Analyst. You will work with data cleaning, excel, dashboards as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "data cleaning",
+        "excel",
+        "dashboards"
+      ],
+      "preferredSkills": [
+        "tableau",
+        "statistics"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "onsite",
+      "employmentType": "part-time",
+      "location": "Madurai"
+    },
+    {
+      "id": "SYN-J11",
+      "occupation": "Accounts Executive",
+      "title": "Accounts Executive",
+      "description": "We are hiring a Accounts Executive. You will work with excel, reconciliation, payroll as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "excel",
+        "reconciliation",
+        "payroll",
+        "accounting"
+      ],
+      "preferredSkills": [
+        "invoicing"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Chennai"
+    },
+    {
+      "id": "SYN-J12",
+      "occupation": "Accounts Executive",
+      "title": "Accounts Assistant",
+      "description": "We are hiring a Accounts Assistant. You will work with excel, tally, bookkeeping as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "excel",
+        "tally",
+        "bookkeeping"
+      ],
+      "preferredSkills": [
+        "accounting"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "onsite",
+      "employmentType": "part-time",
+      "location": "Chennai"
+    },
+    {
+      "id": "SYN-J13",
+      "occupation": "Accounts Executive",
+      "title": "Junior Accountant",
+      "description": "We are hiring a Junior Accountant. You will work with reconciliation, excel, invoicing as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "reconciliation",
+        "excel",
+        "invoicing"
+      ],
+      "preferredSkills": [
+        "gst",
+        "bookkeeping"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J14",
+      "occupation": "Accounts Executive",
+      "title": "Billing Executive",
+      "description": "We are hiring a Billing Executive. You will work with accounting, reconciliation, payroll as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "accounting",
+        "reconciliation",
+        "payroll"
+      ],
+      "preferredSkills": [
+        "tally",
+        "invoicing"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "onsite",
+      "employmentType": "contract",
+      "location": "Coimbatore"
+    },
+    {
+      "id": "SYN-J15",
+      "occupation": "Accounts Executive",
+      "title": "Finance Associate",
+      "description": "We are hiring a Finance Associate. You will work with excel, invoicing, payroll as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "excel",
+        "invoicing",
+        "payroll",
+        "accounting"
+      ],
+      "preferredSkills": [
+        "tally",
+        "bookkeeping"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "full-time",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J16",
+      "occupation": "HR Executive",
+      "title": "HR Executive",
+      "description": "We are hiring a HR Executive. You will work with training, hr policies, payroll as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "training",
+        "hr policies",
+        "payroll",
+        "communication"
+      ],
+      "preferredSkills": [
+        "interviewing",
+        "onboarding"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "remote",
+      "employmentType": "part-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J17",
+      "occupation": "HR Executive",
+      "title": "Recruitment Coordinator",
+      "description": "We are hiring a Recruitment Coordinator. You will work with employee records, onboarding, payroll as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "employee records",
+        "onboarding",
+        "payroll",
+        "recruitment"
+      ],
+      "preferredSkills": [
+        "training"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J18",
+      "occupation": "HR Executive",
+      "title": "HR Assistant",
+      "description": "We are hiring a HR Assistant. You will work with payroll, training, interviewing as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "payroll",
+        "training",
+        "interviewing"
+      ],
+      "preferredSkills": [
+        "recruitment",
+        "communication"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Chennai"
+    },
+    {
+      "id": "SYN-J19",
+      "occupation": "HR Executive",
+      "title": "Talent Acquisition Associate",
+      "description": "We are hiring a Talent Acquisition Associate. You will work with recruitment, hr policies, employee records as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "recruitment",
+        "hr policies",
+        "employee records"
+      ],
+      "preferredSkills": [
+        "interviewing"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J20",
+      "occupation": "HR Executive",
+      "title": "HR Generalist",
+      "description": "We are hiring a HR Generalist. You will work with training, employee records, onboarding as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "training",
+        "employee records",
+        "onboarding",
+        "recruitment"
+      ],
+      "preferredSkills": [
+        "payroll",
+        "hr policies"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "part-time",
+      "location": "Coimbatore"
+    },
+    {
+      "id": "SYN-J21",
+      "occupation": "Project Coordinator",
+      "title": "Project Coordinator",
+      "description": "We are hiring a Project Coordinator. You will work with stakeholder management, scheduling, communication as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "stakeholder management",
+        "scheduling",
+        "communication"
+      ],
+      "preferredSkills": [
+        "excel"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Madurai"
+    },
+    {
+      "id": "SYN-J22",
+      "occupation": "Project Coordinator",
+      "title": "Project Assistant",
+      "description": "We are hiring a Project Assistant. You will work with stakeholder management, scheduling, planning as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "stakeholder management",
+        "scheduling",
+        "planning",
+        "communication"
+      ],
+      "preferredSkills": [
+        "excel"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "onsite",
+      "employmentType": "part-time",
+      "location": "Madurai"
+    },
+    {
+      "id": "SYN-J23",
+      "occupation": "Project Coordinator",
+      "title": "Operations Coordinator",
+      "description": "We are hiring a Operations Coordinator. You will work with reporting, project management, stakeholder management as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "reporting",
+        "project management",
+        "stakeholder management",
+        "communication"
+      ],
+      "preferredSkills": [
+        "excel",
+        "scheduling"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "remote",
+      "employmentType": "contract",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J24",
+      "occupation": "Project Coordinator",
+      "title": "Delivery Coordinator",
+      "description": "We are hiring a Delivery Coordinator. You will work with communication, risk management, planning as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "communication",
+        "risk management",
+        "planning",
+        "excel"
+      ],
+      "preferredSkills": [
+        "project management",
+        "stakeholder management"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "remote",
+      "employmentType": "part-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J25",
+      "occupation": "Project Coordinator",
+      "title": "Program Coordinator",
+      "description": "We are hiring a Program Coordinator. You will work with project management, planning, risk management as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "project management",
+        "planning",
+        "risk management",
+        "reporting"
+      ],
+      "preferredSkills": [
+        "excel"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "onsite",
+      "employmentType": "part-time",
+      "location": "Coimbatore"
+    },
+    {
+      "id": "SYN-J26",
+      "occupation": "Customer Support Executive",
+      "title": "Customer Support Executive",
+      "description": "We are hiring a Customer Support Executive. You will work with crm, communication, problem solving as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "crm",
+        "communication",
+        "problem solving",
+        "email support"
+      ],
+      "preferredSkills": [
+        "ticketing",
+        "customer service"
+      ],
+      "experienceMinYears": 1,
+      "workMode": "onsite",
+      "employmentType": "part-time",
+      "location": "Chennai"
+    },
+    {
+      "id": "SYN-J27",
+      "occupation": "Customer Support Executive",
+      "title": "Support Associate",
+      "description": "We are hiring a Support Associate. You will work with crm, customer service, phone support as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "crm",
+        "customer service",
+        "phone support",
+        "problem solving"
+      ],
+      "preferredSkills": [
+        "typing"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "onsite",
+      "employmentType": "part-time",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J28",
+      "occupation": "Customer Support Executive",
+      "title": "Customer Care Executive",
+      "description": "We are hiring a Customer Care Executive. You will work with customer service, typing, email support as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "customer service",
+        "typing",
+        "email support",
+        "communication"
+      ],
+      "preferredSkills": [
+        "ticketing"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J29",
+      "occupation": "Customer Support Executive",
+      "title": "Helpdesk Executive",
+      "description": "We are hiring a Helpdesk Executive. You will work with phone support, typing, ticketing as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "phone support",
+        "typing",
+        "ticketing"
+      ],
+      "preferredSkills": [
+        "communication",
+        "crm"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "hybrid",
+      "employmentType": "full-time",
+      "location": "Madurai"
+    },
+    {
+      "id": "SYN-J30",
+      "occupation": "Customer Support Executive",
+      "title": "Client Support Specialist",
+      "description": "We are hiring a Client Support Specialist. You will work with typing, ticketing, customer service as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "typing",
+        "ticketing",
+        "customer service",
+        "email support"
+      ],
+      "preferredSkills": [
+        "communication"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J31",
+      "occupation": "Content Writer",
+      "title": "Content Writer",
+      "description": "We are hiring a Content Writer. You will work with editing, social media, writing as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "editing",
+        "social media",
+        "writing",
+        "proofreading"
+      ],
+      "preferredSkills": [
+        "content planning",
+        "wordpress"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "contract",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J32",
+      "occupation": "Content Writer",
+      "title": "Copywriter",
+      "description": "We are hiring a Copywriter. You will work with proofreading, research, social media as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "proofreading",
+        "research",
+        "social media",
+        "writing"
+      ],
+      "preferredSkills": [
+        "editing",
+        "seo"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J33",
+      "occupation": "Content Writer",
+      "title": "Technical Writer",
+      "description": "We are hiring a Technical Writer. You will work with wordpress, proofreading, writing as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "wordpress",
+        "proofreading",
+        "writing"
+      ],
+      "preferredSkills": [
+        "research"
+      ],
+      "experienceMinYears": 0,
+      "workMode": "onsite",
+      "employmentType": "full-time",
+      "location": "Madurai"
+    },
+    {
+      "id": "SYN-J34",
+      "occupation": "Content Writer",
+      "title": "Content Editor",
+      "description": "We are hiring a Content Editor. You will work with editing, writing, research as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "editing",
+        "writing",
+        "research"
+      ],
+      "preferredSkills": [
+        "wordpress",
+        "seo"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J35",
+      "occupation": "Content Writer",
+      "title": "Blog Writer",
+      "description": "We are hiring a Blog Writer. You will work with wordpress, editing, seo as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "wordpress",
+        "editing",
+        "seo",
+        "writing"
+      ],
+      "preferredSkills": [
+        "proofreading",
+        "social media"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "remote",
+      "employmentType": "full-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J36",
+      "occupation": "Trainer",
+      "title": "Trainer",
+      "description": "We are hiring a Trainer. You will work with elearning, mentoring, classroom management as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "elearning",
+        "mentoring",
+        "classroom management"
+      ],
+      "preferredSkills": [
+        "lesson planning"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "onsite",
+      "employmentType": "full-time",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J37",
+      "occupation": "Trainer",
+      "title": "Training Coordinator",
+      "description": "We are hiring a Training Coordinator. You will work with communication, mentoring, teaching as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "communication",
+        "mentoring",
+        "teaching"
+      ],
+      "preferredSkills": [
+        "elearning"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "hybrid",
+      "employmentType": "full-time",
+      "location": "Hyderabad"
+    },
+    {
+      "id": "SYN-J38",
+      "occupation": "Trainer",
+      "title": "Teaching Associate",
+      "description": "We are hiring a Teaching Associate. You will work with teaching, communication, lesson planning as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "teaching",
+        "communication",
+        "lesson planning"
+      ],
+      "preferredSkills": [
+        "elearning"
+      ],
+      "experienceMinYears": 3,
+      "workMode": "remote",
+      "employmentType": "part-time",
+      "location": "Remote"
+    },
+    {
+      "id": "SYN-J39",
+      "occupation": "Trainer",
+      "title": "Learning Facilitator",
+      "description": "We are hiring a Learning Facilitator. You will work with lesson planning, curriculum design, communication as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "lesson planning",
+        "curriculum design",
+        "communication"
+      ],
+      "preferredSkills": [
+        "classroom management"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "onsite",
+      "employmentType": "full-time",
+      "location": "Bengaluru"
+    },
+    {
+      "id": "SYN-J40",
+      "occupation": "Trainer",
+      "title": "Instructor",
+      "description": "We are hiring a Instructor. You will work with elearning, lesson planning, assessment as part of a friendly team, and you will help customers and colleagues every day.",
+      "requiredSkills": [
+        "elearning",
+        "lesson planning",
+        "assessment",
+        "curriculum design"
+      ],
+      "preferredSkills": [
+        "mentoring"
+      ],
+      "experienceMinYears": 2,
+      "workMode": "hybrid",
+      "employmentType": "full-time",
+      "location": "Chennai"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "SYN-P01",
+      "occupation": "Web Developer",
+      "headline": "Web Developer professional",
+      "summary": "Experienced web developer with hands-on work in react and javascript.",
+      "totalExperienceYears": 4,
+      "skills": [
+        {
+          "name": "react"
+        },
+        {
+          "name": "javascript",
+          "confirmed": false
+        },
+        {
+          "name": "css"
+        },
+        {
+          "name": "git"
+        },
+        {
+          "name": "node.js"
+        }
+      ],
+      "experience": [
+        {
+          "title": "React Developer",
+          "skillsUsed": [
+            "react",
+            "css",
+            "git"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Web Developer"
+        ],
+        "workModes": [
+          "onsite",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P02",
+      "occupation": "Web Developer",
+      "headline": "Web Developer professional",
+      "summary": "Experienced web developer with hands-on work in css and javascript.",
+      "totalExperienceYears": 6,
+      "skills": [
+        {
+          "name": "css",
+          "confirmed": false
+        },
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "git"
+        },
+        {
+          "name": "mongodb"
+        },
+        {
+          "name": "react"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Full-stack Developer",
+          "skillsUsed": [
+            "javascript",
+            "git",
+            "mongodb"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Web Developer"
+        ],
+        "workModes": [
+          "remote",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P03",
+      "occupation": "Web Developer",
+      "headline": "Web Developer professional",
+      "summary": "Experienced web developer with hands-on work in javascript and mongodb.",
+      "totalExperienceYears": 8,
+      "skills": [
+        {
+          "name": "javascript"
+        },
+        {
+          "name": "mongodb"
+        },
+        {
+          "name": "css",
+          "confirmed": false
+        },
+        {
+          "name": "node.js"
+        },
+        {
+          "name": "git"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Web Application Developer",
+          "skillsUsed": [
+            "javascript",
+            "mongodb",
+            "node.js"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Web Developer"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P04",
+      "occupation": "Web Developer",
+      "headline": "Web Developer professional",
+      "summary": "Experienced web developer with hands-on work in css and git.",
+      "totalExperienceYears": 5,
+      "skills": [
+        {
+          "name": "css"
+        },
+        {
+          "name": "git"
+        },
+        {
+          "name": "node.js"
+        },
+        {
+          "name": "rest apis"
+        },
+        {
+          "name": "html",
+          "confirmed": false
+        },
+        {
+          "name": "mongodb"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Web Application Developer",
+          "skillsUsed": [
+            "css",
+            "git",
+            "node.js"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Web Developer"
+        ],
+        "workModes": [
+          "onsite"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P05",
+      "occupation": "Data Analyst",
+      "headline": "Data Analyst professional",
+      "summary": "Experienced data analyst with hands-on work in tableau and sql.",
+      "totalExperienceYears": 5,
+      "skills": [
+        {
+          "name": "tableau"
+        },
+        {
+          "name": "sql"
+        },
+        {
+          "name": "data cleaning"
+        },
+        {
+          "name": "python"
+        },
+        {
+          "name": "statistics",
+          "confirmed": false
+        }
+      ],
+      "experience": [
+        {
+          "title": "Data Analyst",
+          "skillsUsed": [
+            "tableau",
+            "sql",
+            "data cleaning"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Data Analyst"
+        ],
+        "workModes": [
+          "hybrid",
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P06",
+      "occupation": "Data Analyst",
+      "headline": "Data Analyst professional",
+      "summary": "Experienced data analyst with hands-on work in excel and tableau.",
+      "totalExperienceYears": 1,
+      "skills": [
+        {
+          "name": "excel",
+          "confirmed": false
+        },
+        {
+          "name": "tableau"
+        },
+        {
+          "name": "sql"
+        },
+        {
+          "name": "reporting"
+        },
+        {
+          "name": "data cleaning"
+        }
+      ],
+      "experience": [
+        {
+          "title": "MIS Executive",
+          "skillsUsed": [
+            "tableau",
+            "sql",
+            "reporting"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Data Analyst"
+        ],
+        "workModes": [
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P07",
+      "occupation": "Data Analyst",
+      "headline": "Data Analyst professional",
+      "summary": "Experienced data analyst with hands-on work in data cleaning and statistics.",
+      "totalExperienceYears": 3,
+      "skills": [
+        {
+          "name": "data cleaning",
+          "confirmed": false
+        },
+        {
+          "name": "statistics"
+        },
+        {
+          "name": "sql"
+        },
+        {
+          "name": "excel"
+        },
+        {
+          "name": "reporting"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Junior Data Analyst",
+          "skillsUsed": [
+            "statistics",
+            "sql",
+            "excel"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Data Analyst"
+        ],
+        "workModes": [
+          "remote",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P08",
+      "occupation": "Data Analyst",
+      "headline": "Data Analyst professional",
+      "summary": "Experienced data analyst with hands-on work in tableau and statistics.",
+      "totalExperienceYears": 3,
+      "skills": [
+        {
+          "name": "tableau"
+        },
+        {
+          "name": "statistics"
+        },
+        {
+          "name": "excel"
+        },
+        {
+          "name": "dashboards",
+          "confirmed": false
+        },
+        {
+          "name": "reporting"
+        }
+      ],
+      "experience": [
+        {
+          "title": "MIS Executive",
+          "skillsUsed": [
+            "tableau",
+            "statistics",
+            "excel"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Data Analyst"
+        ],
+        "workModes": [
+          "onsite",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P09",
+      "occupation": "Accounts Executive",
+      "headline": "Accounts Executive professional",
+      "summary": "Experienced accounts executive with hands-on work in payroll and accounting.",
+      "totalExperienceYears": 2,
+      "skills": [
+        {
+          "name": "payroll",
+          "confirmed": false
+        },
+        {
+          "name": "accounting"
+        },
+        {
+          "name": "bookkeeping"
+        },
+        {
+          "name": "reconciliation"
+        },
+        {
+          "name": "invoicing"
+        },
+        {
+          "name": "excel"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Junior Accountant",
+          "skillsUsed": [
+            "accounting",
+            "bookkeeping",
+            "reconciliation"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Accounts Executive"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P10",
+      "occupation": "Accounts Executive",
+      "headline": "Accounts Executive professional",
+      "summary": "Experienced accounts executive with hands-on work in tally and invoicing.",
+      "totalExperienceYears": 4,
+      "skills": [
+        {
+          "name": "tally"
+        },
+        {
+          "name": "invoicing"
+        },
+        {
+          "name": "bookkeeping",
+          "confirmed": false
+        },
+        {
+          "name": "payroll"
+        },
+        {
+          "name": "excel"
+        },
+        {
+          "name": "accounting"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Finance Associate",
+          "skillsUsed": [
+            "tally",
+            "invoicing",
+            "payroll"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Accounts Executive"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P11",
+      "occupation": "Accounts Executive",
+      "headline": "Accounts Executive professional",
+      "summary": "Experienced accounts executive with hands-on work in bookkeeping and reconciliation.",
+      "totalExperienceYears": 8,
+      "skills": [
+        {
+          "name": "bookkeeping"
+        },
+        {
+          "name": "reconciliation"
+        },
+        {
+          "name": "tally",
+          "confirmed": false
+        },
+        {
+          "name": "gst"
+        },
+        {
+          "name": "excel"
+        },
+        {
+          "name": "accounting"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Billing Executive",
+          "skillsUsed": [
+            "bookkeeping",
+            "reconciliation",
+            "gst"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Accounts Executive"
+        ],
+        "workModes": [
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P12",
+      "occupation": "Accounts Executive",
+      "headline": "Accounts Executive professional",
+      "summary": "Experienced accounts executive with hands-on work in tally and payroll.",
+      "totalExperienceYears": 2,
+      "skills": [
+        {
+          "name": "tally"
+        },
+        {
+          "name": "payroll"
+        },
+        {
+          "name": "bookkeeping",
+          "confirmed": false
+        },
+        {
+          "name": "reconciliation"
+        },
+        {
+          "name": "excel"
+        },
+        {
+          "name": "gst"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Billing Executive",
+          "skillsUsed": [
+            "tally",
+            "payroll",
+            "reconciliation"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Accounts Executive"
+        ],
+        "workModes": [
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P13",
+      "occupation": "HR Executive",
+      "headline": "HR Executive professional",
+      "summary": "Experienced hr executive with hands-on work in recruitment and employee records.",
+      "totalExperienceYears": 1,
+      "skills": [
+        {
+          "name": "recruitment",
+          "confirmed": false
+        },
+        {
+          "name": "employee records"
+        },
+        {
+          "name": "training"
+        },
+        {
+          "name": "payroll"
+        },
+        {
+          "name": "hr policies"
+        },
+        {
+          "name": "onboarding"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Talent Acquisition Associate",
+          "skillsUsed": [
+            "employee records",
+            "training",
+            "payroll"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "HR Executive"
+        ],
+        "workModes": [
+          "hybrid",
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P14",
+      "occupation": "HR Executive",
+      "headline": "HR Executive professional",
+      "summary": "Experienced hr executive with hands-on work in interviewing and onboarding.",
+      "totalExperienceYears": 1,
+      "skills": [
+        {
+          "name": "interviewing",
+          "confirmed": false
+        },
+        {
+          "name": "onboarding"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "employee records"
+        },
+        {
+          "name": "training"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Talent Acquisition Associate",
+          "skillsUsed": [
+            "onboarding",
+            "communication",
+            "employee records"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "HR Executive"
+        ],
+        "workModes": [
+          "onsite",
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P15",
+      "occupation": "HR Executive",
+      "headline": "HR Executive professional",
+      "summary": "Experienced hr executive with hands-on work in employee records and communication.",
+      "totalExperienceYears": 7,
+      "skills": [
+        {
+          "name": "employee records"
+        },
+        {
+          "name": "communication",
+          "confirmed": false
+        },
+        {
+          "name": "payroll"
+        },
+        {
+          "name": "recruitment"
+        },
+        {
+          "name": "hr policies"
+        },
+        {
+          "name": "training"
+        }
+      ],
+      "experience": [
+        {
+          "title": "HR Generalist",
+          "skillsUsed": [
+            "employee records",
+            "payroll",
+            "recruitment"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "HR Executive"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P16",
+      "occupation": "HR Executive",
+      "headline": "HR Executive professional",
+      "summary": "Experienced hr executive with hands-on work in hr policies and interviewing.",
+      "totalExperienceYears": 3,
+      "skills": [
+        {
+          "name": "hr policies"
+        },
+        {
+          "name": "interviewing",
+          "confirmed": false
+        },
+        {
+          "name": "recruitment"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "employee records"
+        }
+      ],
+      "experience": [
+        {
+          "title": "HR Assistant",
+          "skillsUsed": [
+            "hr policies",
+            "recruitment",
+            "communication"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "HR Executive"
+        ],
+        "workModes": [
+          "remote",
+          "onsite"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P17",
+      "occupation": "Project Coordinator",
+      "headline": "Project Coordinator professional",
+      "summary": "Experienced project coordinator with hands-on work in stakeholder management and excel.",
+      "totalExperienceYears": 4,
+      "skills": [
+        {
+          "name": "stakeholder management"
+        },
+        {
+          "name": "excel"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "planning"
+        },
+        {
+          "name": "risk management",
+          "confirmed": false
+        },
+        {
+          "name": "scheduling"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Delivery Coordinator",
+          "skillsUsed": [
+            "stakeholder management",
+            "excel",
+            "communication"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Project Coordinator"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P18",
+      "occupation": "Project Coordinator",
+      "headline": "Project Coordinator professional",
+      "summary": "Experienced project coordinator with hands-on work in communication and risk management.",
+      "totalExperienceYears": 1,
+      "skills": [
+        {
+          "name": "communication"
+        },
+        {
+          "name": "risk management"
+        },
+        {
+          "name": "project management",
+          "confirmed": false
+        },
+        {
+          "name": "scheduling"
+        },
+        {
+          "name": "planning"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Project Coordinator",
+          "skillsUsed": [
+            "communication",
+            "risk management",
+            "scheduling"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Project Coordinator"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P19",
+      "occupation": "Project Coordinator",
+      "headline": "Project Coordinator professional",
+      "summary": "Experienced project coordinator with hands-on work in stakeholder management and reporting.",
+      "totalExperienceYears": 2,
+      "skills": [
+        {
+          "name": "stakeholder management"
+        },
+        {
+          "name": "reporting"
+        },
+        {
+          "name": "project management"
+        },
+        {
+          "name": "scheduling",
+          "confirmed": false
+        },
+        {
+          "name": "planning"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Project Assistant",
+          "skillsUsed": [
+            "stakeholder management",
+            "reporting",
+            "project management"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Project Coordinator"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P20",
+      "occupation": "Project Coordinator",
+      "headline": "Project Coordinator professional",
+      "summary": "Experienced project coordinator with hands-on work in risk management and planning.",
+      "totalExperienceYears": 6,
+      "skills": [
+        {
+          "name": "risk management"
+        },
+        {
+          "name": "planning"
+        },
+        {
+          "name": "reporting"
+        },
+        {
+          "name": "excel",
+          "confirmed": false
+        },
+        {
+          "name": "stakeholder management"
+        },
+        {
+          "name": "project management"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Operations Coordinator",
+          "skillsUsed": [
+            "risk management",
+            "planning",
+            "reporting"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Project Coordinator"
+        ],
+        "workModes": [
+          "onsite",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P21",
+      "occupation": "Customer Support Executive",
+      "headline": "Customer Support Executive professional",
+      "summary": "Experienced customer support executive with hands-on work in communication and problem solving.",
+      "totalExperienceYears": 2,
+      "skills": [
+        {
+          "name": "communication"
+        },
+        {
+          "name": "problem solving"
+        },
+        {
+          "name": "typing"
+        },
+        {
+          "name": "crm",
+          "confirmed": false
+        },
+        {
+          "name": "customer service"
+        },
+        {
+          "name": "email support"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Customer Support Executive",
+          "skillsUsed": [
+            "communication",
+            "problem solving",
+            "typing"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Customer Support Executive"
+        ],
+        "workModes": [
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P22",
+      "occupation": "Customer Support Executive",
+      "headline": "Customer Support Executive professional",
+      "summary": "Experienced customer support executive with hands-on work in crm and problem solving.",
+      "totalExperienceYears": 6,
+      "skills": [
+        {
+          "name": "crm"
+        },
+        {
+          "name": "problem solving",
+          "confirmed": false
+        },
+        {
+          "name": "ticketing"
+        },
+        {
+          "name": "customer service"
+        },
+        {
+          "name": "email support"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Support Associate",
+          "skillsUsed": [
+            "crm",
+            "ticketing",
+            "customer service"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Customer Support Executive"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P23",
+      "occupation": "Customer Support Executive",
+      "headline": "Customer Support Executive professional",
+      "summary": "Experienced customer support executive with hands-on work in phone support and email support.",
+      "totalExperienceYears": 2,
+      "skills": [
+        {
+          "name": "phone support"
+        },
+        {
+          "name": "email support"
+        },
+        {
+          "name": "ticketing"
+        },
+        {
+          "name": "customer service"
+        },
+        {
+          "name": "problem solving"
+        },
+        {
+          "name": "typing",
+          "confirmed": false
+        }
+      ],
+      "experience": [
+        {
+          "title": "Customer Support Executive",
+          "skillsUsed": [
+            "phone support",
+            "email support",
+            "ticketing"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Customer Support Executive"
+        ],
+        "workModes": [
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P24",
+      "occupation": "Customer Support Executive",
+      "headline": "Customer Support Executive professional",
+      "summary": "Experienced customer support executive with hands-on work in customer service and email support.",
+      "totalExperienceYears": 2,
+      "skills": [
+        {
+          "name": "customer service"
+        },
+        {
+          "name": "email support",
+          "confirmed": false
+        },
+        {
+          "name": "crm"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "ticketing"
+        },
+        {
+          "name": "phone support"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Support Associate",
+          "skillsUsed": [
+            "customer service",
+            "crm",
+            "communication"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Customer Support Executive"
+        ],
+        "workModes": [
+          "remote",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P25",
+      "occupation": "Content Writer",
+      "headline": "Content Writer professional",
+      "summary": "Experienced content writer with hands-on work in writing and seo.",
+      "totalExperienceYears": 5,
+      "skills": [
+        {
+          "name": "writing"
+        },
+        {
+          "name": "seo"
+        },
+        {
+          "name": "social media"
+        },
+        {
+          "name": "proofreading"
+        },
+        {
+          "name": "editing",
+          "confirmed": false
+        },
+        {
+          "name": "research"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Copywriter",
+          "skillsUsed": [
+            "writing",
+            "seo",
+            "social media"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Content Writer"
+        ],
+        "workModes": [
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P26",
+      "occupation": "Content Writer",
+      "headline": "Content Writer professional",
+      "summary": "Experienced content writer with hands-on work in wordpress and seo.",
+      "totalExperienceYears": 6,
+      "skills": [
+        {
+          "name": "wordpress"
+        },
+        {
+          "name": "seo",
+          "confirmed": false
+        },
+        {
+          "name": "research"
+        },
+        {
+          "name": "writing"
+        },
+        {
+          "name": "editing"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Blog Writer",
+          "skillsUsed": [
+            "wordpress",
+            "research",
+            "writing"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Content Writer"
+        ],
+        "workModes": [
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P27",
+      "occupation": "Content Writer",
+      "headline": "Content Writer professional",
+      "summary": "Experienced content writer with hands-on work in writing and social media.",
+      "totalExperienceYears": 6,
+      "skills": [
+        {
+          "name": "writing"
+        },
+        {
+          "name": "social media"
+        },
+        {
+          "name": "wordpress"
+        },
+        {
+          "name": "content planning",
+          "confirmed": false
+        },
+        {
+          "name": "proofreading"
+        },
+        {
+          "name": "seo"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Content Writer",
+          "skillsUsed": [
+            "writing",
+            "social media",
+            "wordpress"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Content Writer"
+        ],
+        "workModes": [
+          "remote",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P28",
+      "occupation": "Content Writer",
+      "headline": "Content Writer professional",
+      "summary": "Experienced content writer with hands-on work in research and writing.",
+      "totalExperienceYears": 5,
+      "skills": [
+        {
+          "name": "research"
+        },
+        {
+          "name": "writing"
+        },
+        {
+          "name": "social media"
+        },
+        {
+          "name": "seo"
+        },
+        {
+          "name": "proofreading",
+          "confirmed": false
+        },
+        {
+          "name": "wordpress"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Content Editor",
+          "skillsUsed": [
+            "research",
+            "writing",
+            "social media"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Content Writer"
+        ],
+        "workModes": [
+          "onsite",
+          "hybrid"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P29",
+      "occupation": "Trainer",
+      "headline": "Trainer professional",
+      "summary": "Experienced trainer with hands-on work in teaching and classroom management.",
+      "totalExperienceYears": 3,
+      "skills": [
+        {
+          "name": "teaching",
+          "confirmed": false
+        },
+        {
+          "name": "classroom management"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "assessment"
+        },
+        {
+          "name": "elearning"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Training Coordinator",
+          "skillsUsed": [
+            "classroom management",
+            "communication",
+            "assessment"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Trainer"
+        ],
+        "workModes": [
+          "onsite"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P30",
+      "occupation": "Trainer",
+      "headline": "Trainer professional",
+      "summary": "Experienced trainer with hands-on work in lesson planning and assessment.",
+      "totalExperienceYears": 3,
+      "skills": [
+        {
+          "name": "lesson planning"
+        },
+        {
+          "name": "assessment",
+          "confirmed": false
+        },
+        {
+          "name": "curriculum design"
+        },
+        {
+          "name": "classroom management"
+        },
+        {
+          "name": "teaching"
+        },
+        {
+          "name": "communication"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Learning Facilitator",
+          "skillsUsed": [
+            "lesson planning",
+            "curriculum design",
+            "classroom management"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Trainer"
+        ],
+        "workModes": [
+          "onsite"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P31",
+      "occupation": "Trainer",
+      "headline": "Trainer professional",
+      "summary": "Experienced trainer with hands-on work in curriculum design and mentoring.",
+      "totalExperienceYears": 4,
+      "skills": [
+        {
+          "name": "curriculum design"
+        },
+        {
+          "name": "mentoring"
+        },
+        {
+          "name": "teaching",
+          "confirmed": false
+        },
+        {
+          "name": "classroom management"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "assessment"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Training Coordinator",
+          "skillsUsed": [
+            "curriculum design",
+            "mentoring",
+            "classroom management"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Trainer"
+        ],
+        "workModes": [
+          "hybrid",
+          "remote"
+        ]
+      }
+    },
+    {
+      "id": "SYN-P32",
+      "occupation": "Trainer",
+      "headline": "Trainer professional",
+      "summary": "Experienced trainer with hands-on work in lesson planning and elearning.",
+      "totalExperienceYears": 3,
+      "skills": [
+        {
+          "name": "lesson planning",
+          "confirmed": false
+        },
+        {
+          "name": "elearning"
+        },
+        {
+          "name": "curriculum design"
+        },
+        {
+          "name": "communication"
+        },
+        {
+          "name": "mentoring"
+        }
+      ],
+      "experience": [
+        {
+          "title": "Teaching Associate",
+          "skillsUsed": [
+            "elearning",
+            "curriculum design",
+            "communication"
+          ],
+          "isCurrent": true
+        }
+      ],
+      "preferences": {
+        "targetRoles": [
+          "Trainer"
+        ],
+        "workModes": [
+          "onsite"
+        ]
+      }
+    }
+  ]
+}

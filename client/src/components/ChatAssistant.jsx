@@ -9,6 +9,7 @@ import { api } from '../services/api.js';
 import './ChatAssistant.css';
 
 const ASSISTANT_NAME = 'Thunai';
+const MAX_CHIPS = 3;
 
 const fromBot = (data) => ({
   from: 'bot',
@@ -23,6 +24,7 @@ function ChatAssistant() {
 
   const [open, setOpen] = useState(false);
   const [messages, setMessages] = useState([]);
+  const [asked, setAsked] = useState([]);
   const [input, setInput] = useState('');
   const [busy, setBusy] = useState(false);
   const listRef = useRef(null);
@@ -31,6 +33,7 @@ function ChatAssistant() {
   // Start a fresh conversation when the person logs in or out
   useEffect(() => {
     setMessages([]);
+    setAsked([]);
   }, [userKey]);
 
   // Load the greeting the first time the panel opens
@@ -68,6 +71,7 @@ function ChatAssistant() {
     if (!trimmed || busy) return;
 
     setMessages((current) => [...current, { from: 'user', text: trimmed }]);
+    setAsked((current) => (current.includes(trimmed) ? current : [...current, trimmed]));
     setInput('');
     setBusy(true);
 
@@ -84,8 +88,12 @@ function ChatAssistant() {
     }
   };
 
+  // Show at most 3 suggestions, and never one that was already asked
   const last = messages[messages.length - 1];
-  const quick = last && last.from === 'bot' && !busy ? last.suggestions : [];
+  const quick =
+    last && last.from === 'bot' && !busy
+      ? last.suggestions.filter((q) => !asked.includes(q)).slice(0, MAX_CHIPS)
+      : [];
 
   return (
     <>
@@ -140,7 +148,7 @@ function ChatAssistant() {
           </div>
 
           {quick.length > 0 && (
-            <div className="assistant__quick">
+            <div className="assistant__quick" aria-label="Suggested questions">
               {quick.map((q) => (
                 <button key={q} type="button" onClick={() => send(q)}>
                   {q}

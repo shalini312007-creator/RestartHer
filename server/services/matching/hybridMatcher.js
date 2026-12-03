@@ -1,7 +1,9 @@
 // server/services/matching/hybridMatcher.js
 // Method C: proposed hybrid matching (weighted factors + TF-IDF text similarity).
 // Pure function: no database access, reusable by research scripts.
-// Career-break information is never used here.
+// Career-break information is never used here. The text-similarity input is built from
+// STRUCTURED fields only (skill names, job titles, skills used, target roles), so free text
+// such as a summary that mentions a break cannot change the score.
 
 const { weightedMatch } = require('./weightedMatcher');
 const { cosineSimilarity } = require('./tfidfSimilarity');
@@ -9,12 +11,11 @@ const { HYBRID_WEIGHTS } = require('./matchConfig');
 
 const round2 = (n) => Math.round(n * 100) / 100;
 
-const candidateText = (candidate) => {
-  const parts = [candidate.headline || '', candidate.summary || ''];
+const candidateStructuredText = (candidate) => {
+  const parts = [];
   (candidate.skills || []).forEach((s) => parts.push(typeof s === 'string' ? s : s.name));
   (candidate.experience || []).forEach((e) => {
     parts.push(e.title || '');
-    parts.push(e.description || '');
     (e.skillsUsed || []).forEach((u) => parts.push(u));
   });
   ((candidate.preferences || {}).targetRoles || []).forEach((r) => parts.push(r));
@@ -39,7 +40,7 @@ const hybridMatch = (candidate, job, idf, weights) => {
     preferenceCompatibility: w.preferenceCompatibility,
   });
 
-  const similarity = cosineSimilarity(candidateText(candidate), jobText(job), idf);
+  const similarity = cosineSimilarity(candidateStructuredText(candidate), jobText(job), idf);
 
   // Recompute the score with all five factors (skip factors that do not apply)
   const factors = {
@@ -62,7 +63,8 @@ const hybridMatch = (candidate, job, idf, weights) => {
 
   const explanation = base.explanation.slice();
   explanation.push(
-    'Text similarity between your profile and this job is ' + factors.semanticSimilarity +
+    'Text similarity between your skills, past job titles and target roles and this job is ' +
+      factors.semanticSimilarity +
       '% (word-overlap based, not proof of qualification).'
   );
 
