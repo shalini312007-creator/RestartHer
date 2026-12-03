@@ -1,6 +1,7 @@
-// research/benchmark-career-break.js
+// research/benchmark-career-break.js  (version 2)
 // Career-break sensitivity benchmark. ALL profiles and jobs are SYNTHETIC (generated here).
 // Deterministic: the same seed and reference date always give the same data and results.
+// Version 2: neutral tie-breaking, confidence ranges resampled by profile, and a synthetic accuracy check.
 // Run from the project root:  node research\benchmark-career-break.js
 
 const fs = require('fs');
@@ -18,9 +19,10 @@ const REFERENCE_DATE = new Date('2026-12-02T00:00:00Z'); // fixed, so results do
 const PROFILES_PER_OCCUPATION = 4;
 const JOBS_PER_OCCUPATION = 5;
 const BREAK_YEARS = [1, 3, 5, 7, 10];
+const LONGEST = BREAK_YEARS[BREAK_YEARS.length - 1];
 const CUTOFF = 50; // pretend a platform only shows matches scoring at least this
-const TOP_N = 5; // an employer's shortlist size
-const BOOTSTRAP = 1000;
+const TOP_N = 5; // an employer's shortlist size, and K for the accuracy check
+const BOOTSTRAP = 2000;
 
 const WORK_MODES = ['remote', 'hybrid', 'onsite'];
 const EMPLOYMENT_TYPES = ['full-time', 'full-time', 'part-time', 'contract'];
@@ -63,6 +65,7 @@ const VARIATIONS = [
 const clone = (o) => JSON.parse(JSON.stringify(o));
 const round2 = (n) => Math.round(n * 100) / 100;
 const round3 = (n) => Math.round(n * 1000) / 1000;
+const mean = (values) => values.reduce((a, b) => a + b, 0) / values.length;
 
 const mulberry32 = (seed) => {
   let a = seed;
@@ -99,7 +102,7 @@ const yearsAgoISO = (years) => {
   return d.toISOString();
 };
 
-// ---------- Synthetic data ----------
+// ---------- Synthetic data (same generator and seed as version 1) ----------
 const buildJobs = (rng) => {
   const jobs = [];
   OCCUPATIONS.forEach((occ) => {
@@ -250,20 +253,26 @@ const SCORERS = {
 };
 
 // ---------- Statistics ----------
-const bootstrapCI = (values, rng) => {
-  const n = values.length;
+// Confidence range for a mean, resampling PROFILES (not profile-job pairs).
+const bootstrapCI = (profileValues, rng) => {
+  const n = profileValues.length;
   const means = [];
   for (let b = 0; b < BOOTSTRAP; b += 1) {
     let sum = 0;
-    for (let i = 0; i < n; i += 1) sum += values[Math.floor(rng.next() * n)];
+    for (let i = 0; i < n; i += 1) sum += profileValues[Math.floor(rng.next() * n)];
     means.push(sum / n);
   }
   means.sort((a, b) => a - b);
   return [means[Math.floor(0.025 * BOOTSTRAP)], means[Math.floor(0.975 * BOOTSTRAP)]];
 };
 
-// ---------- Run ----------
 const bootRng = makeRng(SEED + 1);
+const tieRng = makeRng(SEED + 2);
+
+// Fixed random tie-break keys, so tied scores are ordered neutrally (not by profile or job order).
+const TIE_KEYS = PROFILES.map(() => JOBS.map(() => tieRng.next()));
+
+// ---------- Part 1: career-break sensitivity ----------
 const results = [];
 
 Object.keys(SCORERS).forEach((method) => {
@@ -272,22 +281,40 @@ Object.keys(SCORERS).forEach((method) => {
   // Control scores: every profile with no break information, against every job
   const control = PROFILES.map((p) => JOBS.map((j) => scorer(p, j).score));
 
+  // Employer view: this candidate's place among all candidates for one job.
+  // Ties are broken by the neutral random keys; the other candidates stay at the no-break version.
+  const rankAmongOthers = (score, tieKey, pIndex, jIndex) => {
+    let ahead = 0;
+    for (let q = 0; q < PROFILES.length; q += 1) {
+      if (q === pIndex) continue;
+      const other = control[q][jIndex];
+      if (other > score || (other === score && TIE_KEYS_JOB[q][jIndex] < tieKey)) ahead += 1;
+    }
+    return 1 + ahead;
+  };
+  // Per-job tie keys (candidate q on job j)
+  const TIE_KEYS_JOB = TIE_KEYS;
+
   VARIATIONS.forEach((variation) => {
     let absSum = 0;
     let absMax = 0;
     let changed = 0;
     let total = 0;
-    const deltas10 = [];
     let atRisk = 0;
     let dropped = 0;
-    let rankDropSum = 0;
-    let rankPairs = 0;
     let topBase = 0;
     let topLost = 0;
+    const profileDeltaMeans = [];
+    const profileRankMeans = [];
 
     PROFILES.forEach((base, pIndex) => {
+      let pDeltaSum = 0;
+      let pRankSum = 0;
+      let pCount = 0;
+
       BREAK_YEARS.forEach((years) => {
         const variant = makeVariant(base, pIndex, years, variation);
+
         JOBS.forEach((job, jIndex) => {
           const score = scorer(variant, job).score;
           const ctrl = control[pIndex][jIndex];
@@ -298,26 +325,19 @@ Object.keys(SCORERS).forEach((method) => {
           if (Math.abs(delta) > 0.005) changed += 1;
           total += 1;
 
-          if (years === BREAK_YEARS[BREAK_YEARS.length - 1]) {
-            deltas10.push(delta);
+          if (years === LONGEST) {
+            pDeltaSum += delta;
+            pCount += 1;
 
             if (ctrl >= CUTOFF) {
               atRisk += 1;
               if (score < CUTOFF) dropped += 1;
             }
 
-            // Employer view: rank among all candidates for this job (others unchanged)
-            let ahead = 0;
-            let aheadVariant = 0;
-            for (let q = 0; q < PROFILES.length; q += 1) {
-              if (q === pIndex) continue;
-              if (control[q][jIndex] > ctrl) ahead += 1;
-              if (control[q][jIndex] > score) aheadVariant += 1;
-            }
-            const rankControl = 1 + ahead;
-            const rankVariant = 1 + aheadVariant;
-            rankDropSum += rankVariant - rankControl;
-            rankPairs += 1;
+            const tieKey = TIE_KEYS[pIndex][jIndex];
+            const rankControl = rankAmongOthers(ctrl, tieKey, pIndex, jIndex);
+            const rankVariant = rankAmongOthers(score, tieKey, pIndex, jIndex);
+            pRankSum += rankVariant - rankControl;
             if (rankControl <= TOP_N) {
               topBase += 1;
               if (rankVariant > TOP_N) topLost += 1;
@@ -325,10 +345,13 @@ Object.keys(SCORERS).forEach((method) => {
           }
         });
       });
+
+      profileDeltaMeans.push(pDeltaSum / pCount);
+      profileRankMeans.push(pRankSum / pCount);
     });
 
-    const meanDelta10 = deltas10.reduce((a, b) => a + b, 0) / deltas10.length;
-    const ci = bootstrapCI(deltas10, bootRng);
+    const deltaCI = bootstrapCI(profileDeltaMeans, bootRng);
+    const rankCI = bootstrapCI(profileRankMeans, bootRng);
 
     results.push({
       method: method,
@@ -337,16 +360,61 @@ Object.keys(SCORERS).forEach((method) => {
       meanAbsScoreChange: round3(absSum / total),
       maxAbsScoreChange: round2(absMax),
       pairsChangedPercent: round2((changed / total) * 100),
-      meanScoreChangeAt10y: round3(meanDelta10),
-      meanScoreChangeAt10yCI95: [round3(ci[0]), round3(ci[1])],
+      meanScoreChangeAt10y: round3(mean(profileDeltaMeans)),
+      meanScoreChangeAt10yCI95ByProfile: [round3(deltaCI[0]), round3(deltaCI[1])],
       cutoffAtRiskPairs: atRisk,
       cutoffDroppedPairs: dropped,
-      employerMeanRankChangeAt10y: round3(rankDropSum / rankPairs),
+      employerMeanRankChangeAt10y: round3(mean(profileRankMeans)),
+      employerMeanRankChangeAt10yCI95ByProfile: [round3(rankCI[0]), round3(rankCI[1])],
       employerTopNBase: topBase,
       employerTopNLost: topLost,
     });
   });
 });
+
+// ---------- Part 2: synthetic accuracy sanity check (NO break information) ----------
+// "Relevant" means: the job's occupation equals the profile's occupation.
+// The jobs were generated from the same occupations, so this is easy and CIRCULAR.
+// It only checks that the fix did not break normal ranking. It is not evidence about real hiring.
+const ACCURACY_METHODS = ['keyword', 'weighted', 'hybrid_current_structured_only', 'hybrid_before_fix_free_text'];
+
+const accuracyFor = (scorer) => {
+  const precisionPerProfile = [];
+  const ndcgPerProfile = [];
+
+  PROFILES.forEach((profile, pIndex) => {
+    const rows = JOBS.map((job, jIndex) => ({
+      rel: job.occupation === profile.occupation ? 1 : 0,
+      score: scorer(profile, job).score,
+      tie: TIE_KEYS[pIndex][jIndex],
+    }));
+    rows.sort((a, b) => b.score - a.score || a.tie - b.tie);
+
+    const top = rows.slice(0, TOP_N);
+    const hits = top.filter((r) => r.rel === 1).length;
+    precisionPerProfile.push(hits / TOP_N);
+
+    let dcg = 0;
+    top.forEach((r, i) => {
+      dcg += r.rel / Math.log2(i + 2);
+    });
+    const relevantTotal = rows.filter((r) => r.rel === 1).length;
+    let idcg = 0;
+    for (let i = 0; i < Math.min(TOP_N, relevantTotal); i += 1) idcg += 1 / Math.log2(i + 2);
+    ndcgPerProfile.push(idcg > 0 ? dcg / idcg : 0);
+  });
+
+  const pCI = bootstrapCI(precisionPerProfile, bootRng);
+  const nCI = bootstrapCI(ndcgPerProfile, bootRng);
+  return {
+    precisionAt5: round3(mean(precisionPerProfile)),
+    precisionAt5CI95ByProfile: [round3(pCI[0]), round3(pCI[1])],
+    ndcgAt5: round3(mean(ndcgPerProfile)),
+    ndcgAt5CI95ByProfile: [round3(nCI[0]), round3(nCI[1])],
+  };
+};
+
+const accuracy = ACCURACY_METHODS.map((method) => Object.assign({ method: method }, accuracyFor(SCORERS[method])));
 
 // ---------- Save ----------
 const dataDir = path.join(__dirname, 'data');
@@ -375,7 +443,7 @@ fs.writeFileSync(
   path.join(resultsDir, 'benchmark-career-break.json'),
   JSON.stringify(
     {
-      status: 'generated from an actual run of this script',
+      status: 'generated from an actual run of this script (version 2)',
       generatedAt: new Date().toISOString(),
       nodeVersion: process.version,
       dataNote: 'ALL data is SYNTHETIC.',
@@ -387,16 +455,21 @@ fs.writeFileSync(
         breakYears: BREAK_YEARS,
         cutoff: CUTOFF,
         employerTopN: TOP_N,
+        accuracyK: TOP_N,
         bootstrapResamples: BOOTSTRAP,
         variations: VARIATIONS.map((v) => v.name),
+        tieBreaking: 'Tied scores are ordered by fixed random keys (seeded), so no profile or job is favoured by position.',
       },
       notes: [
         'recency_baseline_RESEARCH_ONLY is a research comparison whose penalty (10% per year, minimum 40%) was written by the author. Its size is by construction and is not evidence about any real product.',
         'The sentence filter and both sets of wordings were written by the same author. Held-out means unseen by the filter, not independent.',
-        'Employer view: one candidate gets break information, all other candidates stay at the no-break version. Ties are not counted as ahead.',
+        'Employer view: one candidate gets break information, all other candidates stay at the no-break version.',
+        'Confidence ranges resample profiles (32), not profile-job pairs. They are still based on synthetic template data.',
+        'The accuracy check is CIRCULAR: relevance is defined from the same occupations used to generate the data. It is a sanity check that ranking still works, not evidence about real hiring.',
         'Scores are match indicators on a 0 to 100 scale. This is a small synthetic pilot, not evidence about real hiring.',
       ],
       results: results,
+      accuracySanityCheck: accuracy,
     },
     null,
     2
@@ -405,17 +478,25 @@ fs.writeFileSync(
 
 // ---------- Print ----------
 const fmt = (n) => (n > 0 ? '+' : '') + n;
-console.log('Career-break benchmark (ALL data SYNTHETIC)');
+console.log('Career-break benchmark v2 (ALL data SYNTHETIC)');
 console.log(PROFILES.length + ' profiles, ' + JOBS.length + ' jobs, break lengths ' + BREAK_YEARS.join(', ') + ' years, seed ' + SEED + '\n');
 console.table(
   results.map((r) => ({
     method: r.method,
     variation: r.variation,
-    change10y: fmt(r.meanScoreChangeAt10y) + ' [' + r.meanScoreChangeAt10yCI95[0] + ', ' + r.meanScoreChangeAt10yCI95[1] + ']',
+    change10y: fmt(r.meanScoreChangeAt10y) + ' [' + r.meanScoreChangeAt10yCI95ByProfile[0] + ', ' + r.meanScoreChangeAt10yCI95ByProfile[1] + ']',
     maxAbs: r.maxAbsScoreChange,
     cutoffDrop: r.cutoffDroppedPairs + '/' + r.cutoffAtRiskPairs,
     rankChange: fmt(r.employerMeanRankChangeAt10y),
     top5Lost: r.employerTopNLost + '/' + r.employerTopNBase,
+  }))
+);
+console.log('\nSynthetic accuracy sanity check (no break information; CIRCULAR, not evidence about real hiring)');
+console.table(
+  accuracy.map((a) => ({
+    method: a.method,
+    'P@5': a.precisionAt5 + ' [' + a.precisionAt5CI95ByProfile[0] + ', ' + a.precisionAt5CI95ByProfile[1] + ']',
+    'NDCG@5': a.ndcgAt5 + ' [' + a.ndcgAt5CI95ByProfile[0] + ', ' + a.ndcgAt5CI95ByProfile[1] + ']',
   }))
 );
 console.log('\nResults saved to research/results/benchmark-career-break.json');

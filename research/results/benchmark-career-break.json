@@ -1,6 +1,6 @@
 {
-  "status": "generated from an actual run of this script",
-  "generatedAt": "2026-12-02T09:42:10.753Z",
+  "status": "generated from an actual run of this script (version 2)",
+  "generatedAt": "2026-12-03T03:09:59.325Z",
   "nodeVersion": "v14.21.3",
   "dataNote": "ALL data is SYNTHETIC.",
   "design": {
@@ -17,18 +17,22 @@
     ],
     "cutoff": 50,
     "employerTopN": 5,
-    "bootstrapResamples": 1000,
+    "accuracyK": 5,
+    "bootstrapResamples": 2000,
     "variations": [
       "structured_fields",
       "text_dev_wordings",
       "text_heldout_wordings",
       "structured_plus_heldout_text"
-    ]
+    ],
+    "tieBreaking": "Tied scores are ordered by fixed random keys (seeded), so no profile or job is favoured by position."
   },
   "notes": [
     "recency_baseline_RESEARCH_ONLY is a research comparison whose penalty (10% per year, minimum 40%) was written by the author. Its size is by construction and is not evidence about any real product.",
     "The sentence filter and both sets of wordings were written by the same author. Held-out means unseen by the filter, not independent.",
-    "Employer view: one candidate gets break information, all other candidates stay at the no-break version. Ties are not counted as ahead.",
+    "Employer view: one candidate gets break information, all other candidates stay at the no-break version.",
+    "Confidence ranges resample profiles (32), not profile-job pairs. They are still based on synthetic template data.",
+    "The accuracy check is CIRCULAR: relevance is defined from the same occupations used to generate the data. It is a sanity check that ranking still works, not evidence about real hiring.",
     "Scores are match indicators on a 0 to 100 scale. This is a small synthetic pilot, not evidence about real hiring."
   ],
   "results": [
@@ -40,14 +44,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 6,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 523,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -58,14 +66,18 @@
       "maxAbsScoreChange": 5.89,
       "pairsChangedPercent": 0.63,
       "meanScoreChangeAt10y": 0.037,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0.014,
-        0.064
+        0.06
       ],
       "cutoffAtRiskPairs": 6,
       "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": -0.045,
-      "employerTopNBase": 523,
+      "employerMeanRankChangeAt10y": -0.054,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.095,
+        -0.019
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -76,14 +88,18 @@
       "maxAbsScoreChange": 6.25,
       "pairsChangedPercent": 0.63,
       "meanScoreChangeAt10y": 0.039,
-      "meanScoreChangeAt10yCI95": [
-        0.015,
-        0.068
+      "meanScoreChangeAt10yCI95ByProfile": [
+        0.02,
+        0.063
       ],
       "cutoffAtRiskPairs": 6,
       "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 523,
+      "employerMeanRankChangeAt10y": -0.063,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.12,
+        -0.018
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -94,14 +110,18 @@
       "maxAbsScoreChange": 6.25,
       "pairsChangedPercent": 0.63,
       "meanScoreChangeAt10y": 0.039,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0.015,
-        0.068
+        0.063
       ],
       "cutoffAtRiskPairs": 6,
       "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 523,
+      "employerMeanRankChangeAt10y": -0.063,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.12,
+        -0.02
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -112,14 +132,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 112,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 354,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -130,14 +154,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 112,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 354,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -148,14 +176,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 112,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 354,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -166,14 +198,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 112,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 354,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -184,14 +220,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 129,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -202,14 +242,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 129,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -220,14 +264,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 129,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -238,14 +286,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 129,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -256,14 +308,18 @@
       "maxAbsScoreChange": 0,
       "pairsChangedPercent": 0,
       "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
+      "meanScoreChangeAt10yCI95ByProfile": [
         0,
         0
       ],
       "cutoffAtRiskPairs": 125,
       "cutoffDroppedPairs": 0,
       "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 0
     },
     {
@@ -274,195 +330,293 @@
       "maxAbsScoreChange": 1.51,
       "pairsChangedPercent": 29.41,
       "meanScoreChangeAt10y": -0.009,
-      "meanScoreChangeAt10yCI95": [
-        -0.014,
-        -0.003
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -0.011,
+        -0.007
       ],
       "cutoffAtRiskPairs": 125,
       "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": -0.004,
-      "employerTopNBase": 302,
+      "employerMeanRankChangeAt10y": -0.011,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.027,
+        0.002
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 0
+    },
+    {
+      "method": "hybrid_before_fix_free_text",
+      "variation": "text_heldout_wordings",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0.027,
+      "maxAbsScoreChange": 1.79,
+      "pairsChangedPercent": 30.47,
+      "meanScoreChangeAt10y": -0.01,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -0.014,
+        -0.007
+      ],
+      "cutoffAtRiskPairs": 125,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": -0.009,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.026,
+        0.005
+      ],
+      "employerTopNBase": 200,
       "employerTopNLost": 1
     },
     {
       "method": "hybrid_before_fix_free_text",
+      "variation": "structured_plus_heldout_text",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0.027,
+      "maxAbsScoreChange": 1.79,
+      "pairsChangedPercent": 30.47,
+      "meanScoreChangeAt10y": -0.01,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -0.014,
+        -0.007
+      ],
+      "cutoffAtRiskPairs": 125,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": -0.009,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.026,
+        0.005
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 1
+    },
+    {
+      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
+      "variation": "structured_fields",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0,
+      "maxAbsScoreChange": 0,
+      "pairsChangedPercent": 0,
+      "meanScoreChangeAt10y": 0,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "cutoffAtRiskPairs": 125,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": 0,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 0
+    },
+    {
+      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
+      "variation": "text_dev_wordings",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0,
+      "maxAbsScoreChange": 0,
+      "pairsChangedPercent": 0,
+      "meanScoreChangeAt10y": 0,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "cutoffAtRiskPairs": 125,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": 0,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 0
+    },
+    {
+      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
       "variation": "text_heldout_wordings",
       "pairsCompared": 6400,
       "meanAbsScoreChange": 0.027,
       "maxAbsScoreChange": 1.79,
       "pairsChangedPercent": 30.47,
       "meanScoreChangeAt10y": -0.01,
-      "meanScoreChangeAt10yCI95": [
-        -0.017,
-        -0.002
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -0.014,
+        -0.007
       ],
       "cutoffAtRiskPairs": 125,
       "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0.008,
-      "employerTopNBase": 302,
-      "employerTopNLost": 2
+      "employerMeanRankChangeAt10y": -0.009,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.026,
+        0.004
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 1
+    },
+    {
+      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
+      "variation": "structured_plus_heldout_text",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0.027,
+      "maxAbsScoreChange": 1.79,
+      "pairsChangedPercent": 30.47,
+      "meanScoreChangeAt10y": -0.01,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -0.014,
+        -0.007
+      ],
+      "cutoffAtRiskPairs": 125,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": -0.009,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        -0.027,
+        0.005
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 1
+    },
+    {
+      "method": "recency_baseline_RESEARCH_ONLY",
+      "variation": "structured_fields",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 9.257,
+      "maxAbsScoreChange": 60,
+      "pairsChangedPercent": 100,
+      "meanScoreChangeAt10y": -13.225,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -13.886,
+        -12.56
+      ],
+      "cutoffAtRiskPairs": 112,
+      "cutoffDroppedPairs": 112,
+      "employerMeanRankChangeAt10y": 8.073,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        7.614,
+        8.536
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 155
+    },
+    {
+      "method": "recency_baseline_RESEARCH_ONLY",
+      "variation": "text_dev_wordings",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0,
+      "maxAbsScoreChange": 0,
+      "pairsChangedPercent": 0,
+      "meanScoreChangeAt10y": 0,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "cutoffAtRiskPairs": 112,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": 0,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 0
+    },
+    {
+      "method": "recency_baseline_RESEARCH_ONLY",
+      "variation": "text_heldout_wordings",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 0,
+      "maxAbsScoreChange": 0,
+      "pairsChangedPercent": 0,
+      "meanScoreChangeAt10y": 0,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "cutoffAtRiskPairs": 112,
+      "cutoffDroppedPairs": 0,
+      "employerMeanRankChangeAt10y": 0,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        0,
+        0
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 0
+    },
+    {
+      "method": "recency_baseline_RESEARCH_ONLY",
+      "variation": "structured_plus_heldout_text",
+      "pairsCompared": 6400,
+      "meanAbsScoreChange": 9.257,
+      "maxAbsScoreChange": 60,
+      "pairsChangedPercent": 100,
+      "meanScoreChangeAt10y": -13.225,
+      "meanScoreChangeAt10yCI95ByProfile": [
+        -13.907,
+        -12.532
+      ],
+      "cutoffAtRiskPairs": 112,
+      "cutoffDroppedPairs": 112,
+      "employerMeanRankChangeAt10y": 8.073,
+      "employerMeanRankChangeAt10yCI95ByProfile": [
+        7.591,
+        8.534
+      ],
+      "employerTopNBase": 200,
+      "employerTopNLost": 155
+    }
+  ],
+  "accuracySanityCheck": [
+    {
+      "method": "keyword",
+      "precisionAt5": 0.975,
+      "precisionAt5CI95ByProfile": [
+        0.944,
+        1
+      ],
+      "ndcgAt5": 0.983,
+      "ndcgAt5CI95ByProfile": [
+        0.961,
+        1
+      ]
+    },
+    {
+      "method": "weighted",
+      "precisionAt5": 0.931,
+      "precisionAt5CI95ByProfile": [
+        0.894,
+        0.969
+      ],
+      "ndcgAt5": 0.953,
+      "ndcgAt5CI95ByProfile": [
+        0.926,
+        0.979
+      ]
+    },
+    {
+      "method": "hybrid_current_structured_only",
+      "precisionAt5": 0.988,
+      "precisionAt5CI95ByProfile": [
+        0.969,
+        1
+      ],
+      "ndcgAt5": 0.992,
+      "ndcgAt5CI95ByProfile": [
+        0.979,
+        1
+      ]
     },
     {
       "method": "hybrid_before_fix_free_text",
-      "variation": "structured_plus_heldout_text",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0.027,
-      "maxAbsScoreChange": 1.79,
-      "pairsChangedPercent": 30.47,
-      "meanScoreChangeAt10y": -0.01,
-      "meanScoreChangeAt10yCI95": [
-        -0.017,
-        -0.004
+      "precisionAt5": 0.994,
+      "precisionAt5CI95ByProfile": [
+        0.981,
+        1
       ],
-      "cutoffAtRiskPairs": 125,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0.008,
-      "employerTopNBase": 302,
-      "employerTopNLost": 2
-    },
-    {
-      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
-      "variation": "structured_fields",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0,
-      "maxAbsScoreChange": 0,
-      "pairsChangedPercent": 0,
-      "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
-        0,
-        0
-      ],
-      "cutoffAtRiskPairs": 125,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
-      "employerTopNLost": 0
-    },
-    {
-      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
-      "variation": "text_dev_wordings",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0,
-      "maxAbsScoreChange": 0,
-      "pairsChangedPercent": 0,
-      "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
-        0,
-        0
-      ],
-      "cutoffAtRiskPairs": 125,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 302,
-      "employerTopNLost": 0
-    },
-    {
-      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
-      "variation": "text_heldout_wordings",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0.027,
-      "maxAbsScoreChange": 1.79,
-      "pairsChangedPercent": 30.47,
-      "meanScoreChangeAt10y": -0.01,
-      "meanScoreChangeAt10yCI95": [
-        -0.017,
-        -0.003
-      ],
-      "cutoffAtRiskPairs": 125,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0.008,
-      "employerTopNBase": 302,
-      "employerTopNLost": 2
-    },
-    {
-      "method": "hybrid_before_fix_plus_filter_EXPERIMENTAL",
-      "variation": "structured_plus_heldout_text",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0.027,
-      "maxAbsScoreChange": 1.79,
-      "pairsChangedPercent": 30.47,
-      "meanScoreChangeAt10y": -0.01,
-      "meanScoreChangeAt10yCI95": [
-        -0.016,
-        -0.003
-      ],
-      "cutoffAtRiskPairs": 125,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0.008,
-      "employerTopNBase": 302,
-      "employerTopNLost": 2
-    },
-    {
-      "method": "recency_baseline_RESEARCH_ONLY",
-      "variation": "structured_fields",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 9.257,
-      "maxAbsScoreChange": 60,
-      "pairsChangedPercent": 100,
-      "meanScoreChangeAt10y": -13.225,
-      "meanScoreChangeAt10yCI95": [
-        -13.759,
-        -12.665
-      ],
-      "cutoffAtRiskPairs": 112,
-      "cutoffDroppedPairs": 112,
-      "employerMeanRankChangeAt10y": 11.385,
-      "employerTopNBase": 354,
-      "employerTopNLost": 309
-    },
-    {
-      "method": "recency_baseline_RESEARCH_ONLY",
-      "variation": "text_dev_wordings",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0,
-      "maxAbsScoreChange": 0,
-      "pairsChangedPercent": 0,
-      "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
-        0,
-        0
-      ],
-      "cutoffAtRiskPairs": 112,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 354,
-      "employerTopNLost": 0
-    },
-    {
-      "method": "recency_baseline_RESEARCH_ONLY",
-      "variation": "text_heldout_wordings",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 0,
-      "maxAbsScoreChange": 0,
-      "pairsChangedPercent": 0,
-      "meanScoreChangeAt10y": 0,
-      "meanScoreChangeAt10yCI95": [
-        0,
-        0
-      ],
-      "cutoffAtRiskPairs": 112,
-      "cutoffDroppedPairs": 0,
-      "employerMeanRankChangeAt10y": 0,
-      "employerTopNBase": 354,
-      "employerTopNLost": 0
-    },
-    {
-      "method": "recency_baseline_RESEARCH_ONLY",
-      "variation": "structured_plus_heldout_text",
-      "pairsCompared": 6400,
-      "meanAbsScoreChange": 9.257,
-      "maxAbsScoreChange": 60,
-      "pairsChangedPercent": 100,
-      "meanScoreChangeAt10y": -13.225,
-      "meanScoreChangeAt10yCI95": [
-        -13.751,
-        -12.689
-      ],
-      "cutoffAtRiskPairs": 112,
-      "cutoffDroppedPairs": 112,
-      "employerMeanRankChangeAt10y": 11.385,
-      "employerTopNBase": 354,
-      "employerTopNLost": 309
+      "ndcgAt5": 0.996,
+      "ndcgAt5CI95ByProfile": [
+        0.988,
+        1
+      ]
     }
   ]
 }
