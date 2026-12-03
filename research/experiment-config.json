@@ -1,0 +1,52 @@
+{
+    "status": "Settings used by research/benchmark-career-break.js (version 2). Must match the script.",
+    "dataNote": "All data is synthetic.",
+    "seed": 20261202,
+    "referenceDate": "2026-12-02T00:00:00Z",
+    "profilesPerOccupation": 4,
+    "jobsPerOccupation": 5,
+    "occupations": 8,
+    "breakYears": [1, 3, 5, 7, 10],
+    "cutoff": 50,
+    "employerTopN": 5,
+    "accuracyK": 5,
+    "bootstrapResamples": 2000,
+    "bootstrapUnit": "profile",
+    "variations": [
+      "structured_fields",
+      "text_dev_wordings",
+      "text_heldout_wordings",
+      "structured_plus_heldout_text"
+    ],
+    "methods": {
+      "keyword": "Method A, rule-based word overlap",
+      "weighted": "Method B, rule-based weighted skill score",
+      "hybrid_current_structured_only": "Method C as used in the application, TF-IDF over structured fields",
+      "hybrid_before_fix_free_text": "Method C before free text was removed from its input (research only)",
+      "hybrid_before_fix_plus_filter_EXPERIMENTAL": "Previous version plus a rule-based sentence filter (research only)",
+      "recency_baseline_RESEARCH_ONLY": "Weighted score times max(0.4, 1 minus 0.1 per year since last job). The penalty was chosen by the author. Not used in the application."
+    },
+    "weights": {
+      "weighted": {
+        "requiredSkillCoverage": 0.5,
+        "preferredSkillOverlap": 0.2,
+        "experienceRelevance": 0.15,
+        "preferenceCompatibility": 0.15
+      },
+      "hybrid": {
+        "requiredSkillCoverage": 0.4,
+        "preferredSkillOverlap": 0.15,
+        "experienceRelevance": 0.15,
+        "preferenceCompatibility": 0.1,
+        "semanticSimilarity": 0.2
+      },
+      "tuning": "None. These weights were chosen by the author and have not been tuned on any labelled data."
+    },
+    "pending": [
+      "Human relevance labels (RQ1)",
+      "Skill extraction and skill-gap annotation (RQ2)",
+      "Real job postings from permitted sources",
+      "Pretrained semantic embedding comparison",
+      "evaluate-ranking.js and evaluate-skill-gaps.js"
+    ]
+  }
