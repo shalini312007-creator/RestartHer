@@ -33,7 +33,6 @@ function Footer() {
           <h3>Explore</h3>
           <Link to="/jobs">Browse jobs</Link>
           <Link to="/how-it-works">How it works</Link>
-          <Link to="/career-resources">Career resources</Link>
           <Link to="/about">About us</Link>
         </nav>
 

@@ -7,6 +7,12 @@ import ScrollToMessages from './components/ScrollToMessages.jsx';
 import Home from './pages/public/Home.jsx';
 import Jobs from './pages/public/Jobs.jsx';
 import JobDetails from './pages/public/JobDetails.jsx';
+import About from './pages/public/About.jsx';
+import HowItWorks from './pages/public/HowItWorks.jsx';
+import Privacy from './pages/public/Privacy.jsx';
+import Terms from './pages/public/Terms.jsx';
+import Contact from './pages/public/Contact.jsx';
+import NotFound from './pages/public/NotFound.jsx';
 import Login from './pages/auth/Login.jsx';
 import Register from './pages/auth/Register.jsx';
 import CandidateDashboard from './pages/candidate/CandidateDashboard.jsx';
@@ -28,6 +34,11 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/jobs" element={<Jobs />} />
           <Route path="/jobs/:id" element={<JobDetails />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/how-it-works" element={<HowItWorks />} />
+          <Route path="/privacy" element={<Privacy />} />
+          <Route path="/terms" element={<Terms />} />
+          <Route path="/contact" element={<Contact />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/dashboard" element={<DashboardRedirect />} />
@@ -47,6 +58,8 @@ function App() {
             <Route path="/employer/jobs/:id/applications" element={<JobApplications />} />
             <Route path="/employer/applications/:id" element={<ApplicationDetail />} />
           </Route>
+
+          <Route path="*" element={<NotFound />} />
         </Route>
       </Routes>
     </>
