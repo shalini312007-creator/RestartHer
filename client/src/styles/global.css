@@ -34,6 +34,9 @@
     /* Shape and shadow */
     --radius: 10px;
     --shadow: 0 2px 12px rgba(74, 29, 92, 0.08);
+    --shadow-lg: 0 14px 40px rgba(74, 29, 92, 0.16);
+    --color-blush: #fdf1f3;
+    --font-heading: Georgia, 'Times New Roman', serif;
   
     /* Typography */
     --font-body: 'Segoe UI', system-ui, -apple-system, Roboto, Arial, sans-serif;

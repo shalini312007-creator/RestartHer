@@ -12,8 +12,8 @@ function Footer() {
         <div className="container footer__trust-inner">
           <ShieldCheck size={22} aria-hidden="true" />
           <p>
-            Your resume stays private. Career-break details are optional and are never used to
-            lower a job match.
+          Your phone number is never shared with employers. Career-break details are optional and
+            are never used to lower a job match.
           </p>
         </div>
       </div>
