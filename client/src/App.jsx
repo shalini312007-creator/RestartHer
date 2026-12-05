@@ -12,9 +12,11 @@ import HowItWorks from './pages/public/HowItWorks.jsx';
 import Privacy from './pages/public/Privacy.jsx';
 import Terms from './pages/public/Terms.jsx';
 import Contact from './pages/public/Contact.jsx';
+import AccountDeleted from './pages/public/AccountDeleted.jsx';
 import NotFound from './pages/public/NotFound.jsx';
 import Login from './pages/auth/Login.jsx';
 import Register from './pages/auth/Register.jsx';
+import AccountSettings from './pages/account/AccountSettings.jsx';
 import CandidateDashboard from './pages/candidate/CandidateDashboard.jsx';
 import CandidateProfile from './pages/candidate/CandidateProfile.jsx';
 import SavedJobs from './pages/candidate/SavedJobs.jsx';
@@ -39,9 +41,14 @@ function App() {
           <Route path="/privacy" element={<Privacy />} />
           <Route path="/terms" element={<Terms />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/account-deleted" element={<AccountDeleted />} />
           <Route path="/login" element={<Login />} />
           <Route path="/register" element={<Register />} />
           <Route path="/dashboard" element={<DashboardRedirect />} />
+
+          <Route element={<ProtectedRoute />}>
+            <Route path="/account/settings" element={<AccountSettings />} />
+          </Route>
 
           <Route element={<ProtectedRoute roles={['candidate']} />}>
             <Route path="/candidate/dashboard" element={<CandidateDashboard />} />

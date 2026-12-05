@@ -75,7 +75,7 @@ function Privacy() {
         <ul>
           <li>You can edit your profile, remove saved jobs and withdraw applications at any time.</li>
           <li>You choose whether employers can see your career-break details.</li>
-          <li>Account deletion is <strong>not built into the site yet</strong>. To ask us to delete your account and data, please contact us.</li>
+          <li>You can <strong>delete your account yourself</strong> in Account settings. This permanently removes your account, profile, saved jobs and applications. An employer account also deletes its jobs and the applications received for them. This cannot be undone. If an employer has already seen your application, they may have kept their own notes or copies, which we cannot delete.</li>
         </ul>
 
         <h2>Who this is for</h2>

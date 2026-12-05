@@ -1,4 +1,4 @@
 // client/src/constants/siteInfo.js
-// Put a PUBLIC contact email between the quotes. Use an address you are happy to show to everyone.
-export const CONTACT_EMAIL = '';
-export const LAST_UPDATED = 'December 4, 2026';
+// A PUBLIC contact email shown on the Contact and Privacy pages.
+export const CONTACT_EMAIL = 'restarthercareer@gmail.com';
+export const LAST_UPDATED = 'December 5, 2026';

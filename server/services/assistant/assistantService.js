@@ -182,7 +182,7 @@ const HANDLERS = {
         '• Employers can see your profile only if you apply to their job.\n' +
         '• They see your name, email, skills and experience. Your phone number is never shared.\n' +
         '• Your career break is shown to an employer only if you allow it.\n\n' +
-        'Not built yet: resume upload and account deletion. I will not pretend they exist.'
+        'You can delete your account yourself in Account settings. Resume upload is not available yet.'
     ),
 
   returnship: async () =>

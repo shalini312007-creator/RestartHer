@@ -88,6 +88,7 @@ function Navbar() {
                         <Link to="/candidate/applications">My applications</Link>
                       </>
                     )}
+                                        <Link to="/account/settings">Account settings</Link>
                     <button type="button" onClick={handleLogout}>Log out</button>
                   </div>
                 )}

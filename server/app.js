@@ -16,6 +16,7 @@ const skillGapRoutes = require('./routes/skillGapRoutes');
 const applicationRoutes = require('./routes/applicationRoutes');
 const savedJobRoutes = require('./routes/savedJobRoutes');
 const assistantRoutes = require('./routes/assistantRoutes');
+const accountRoutes = require('./routes/accountRoutes');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 
 const app = express();
@@ -53,6 +54,7 @@ app.use('/api/skill-gap', skillGapRoutes);
 app.use('/api/applications', applicationRoutes);
 app.use('/api/saved-jobs', savedJobRoutes);
 app.use('/api/assistant', assistantRoutes);
+app.use('/api/account', accountRoutes);
 
 // Errors (must stay last)
 app.use(notFound);

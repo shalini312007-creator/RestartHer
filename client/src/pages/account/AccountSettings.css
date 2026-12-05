@@ -1,0 +1,56 @@
+/* client/src/pages/account/AccountSettings.css */
+.danger-zone {
+    margin-top: var(--space-6);
+    padding: var(--space-5);
+    background: var(--color-surface);
+    border: 1px solid #f0b8b4;
+    border-left: 5px solid var(--color-danger);
+    border-radius: var(--radius);
+  }
+  
+  .danger-zone h2 {
+    margin-top: 0;
+    color: var(--color-danger);
+  }
+  
+  .danger-zone__small {
+    font-size: 0.9rem;
+    color: var(--color-text-muted);
+  }
+  
+  .danger-zone__alert {
+    padding: var(--space-3) var(--space-4);
+    margin-bottom: var(--space-4);
+    font-weight: 500;
+    color: var(--color-danger);
+    background: #fdecea;
+    border-radius: var(--radius);
+  }
+  
+  .danger-zone__check {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+    cursor: pointer;
+  }
+  
+  .danger-zone__button {
+    padding: var(--space-3) var(--space-5);
+    font: inherit;
+    font-weight: 700;
+    color: #fff;
+    background: var(--color-danger);
+    border: none;
+    border-radius: 999px;
+    cursor: pointer;
+  }
+  
+  .danger-zone__button:hover:not(:disabled) {
+    background: #8f1d17;
+  }
+  
+  .danger-zone__button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
